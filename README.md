@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Coding" width="480" />
+  <img src="https://raw.githubusercontent.com/Abhisheknaiidu/Abhisheknaiidu/master/code.gif" alt="Coding" width="480" />
 </p>
 
 <p align="center">
@@ -19,7 +19,8 @@
 
 - 🎓 Computer Science student at **Damietta University** — Faculty of Computers & Artificial Intelligence (Class of 2029)
 - 🔭 Currently focused on **backend depth**: authentication, REST APIs, and scalable architecture
-- 🚀 Built **Maharty**, a local services platform (DEPI graduation project) — I owned the entire backend
+- 🚀 I build my projects end-to-end myself — frontend, backend, and database
+- 🤝 Also contributed the **entire backend** of **Maharty**, a local services platform (DEPI graduation project)
 - 🌱 Learning advanced patterns in **React** and **Node.js**
 - 💬 Ask me about **React, Node.js, Express, MongoDB, and building full-stack apps**
 - 📫 Reach me at **darelemary@gmail.com**
@@ -31,10 +32,12 @@
 
 | Project | What it is | Stack |
 |---|---|---|
-| **Maharty** | Local services platform connecting customers with craftsmen — requests, offers, booking, reviews, admin moderation | React · Node.js · Express · MongoDB |
-| **ThinkBoard** | MERN notes app with full CRUD and a clean dark UI | React · daisyUI · Node.js · Express · MongoDB |
-| **BookMark Manager** | Save, organize, and search your bookmarks | JavaScript · HTML · CSS |
-| **PhotonSoft** | Desktop apps for tutoring centers, clinics, and pharmacies — Excel export & WhatsApp notifications | Python · SQLite |
+| **CS Space** | Web app built for CS students, deployed on Railway — designed and built solo | Flask · Python |
+| **PhotonSoft** | Desktop apps for tutoring centers, clinics, and pharmacies — Excel export & WhatsApp notifications | Python · ttkbootstrap · SQLite |
+| **[MERN Projects Journey](https://github.com/hemoelemary/MERN-Projects-Journey)** | Real-world MERN applications built while mastering full-stack development | React · Node.js · Express · MongoDB |
+| **[HamodaGallery](https://github.com/hemoelemary/HamodaGallery)** | Full-stack gallery web app | Django · SQLite · Bootstrap · jQuery |
+| **[Freelancing Projects](https://github.com/hemoelemary/Freelancing-Projects-My-Journey-In-Nafezly)** | Client projects delivered through Nafezly | HTML · CSS · JavaScript |
+| **[IslamRadio](https://github.com/hemoelemary/IslamRadio-Website-for-Quran-And-Hadith)** | Quran & Hadith radio website | HTML · CSS · JavaScript · Bootstrap · jQuery |
 
 ---
 
@@ -47,6 +50,7 @@
   <a href="https://nodejs.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/></a>
   <a href="https://expressjs.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/></a>
   <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/></a>
+  <a href="https://mongoosejs.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongoose/mongoose-original.svg" alt="mongoose" width="40" height="40"/></a>
   <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tailwindcss/tailwindcss-plain-wordmark.svg" alt="tailwind" width="40" height="40"/></a>
   <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/></a>
   <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/></a>
@@ -60,6 +64,9 @@
   <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="git" width="40" height="40"/></a>
   <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/></a>
   <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/></a>
+
+  <a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" alt="vscode" width="40" height="40"/></a>
+  <a href="https://github.com/hemoelemary" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="github" width="40" height="40"/></a>
 </p>
 
 ---
